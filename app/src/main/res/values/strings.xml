@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">Healthcare</string>
+    <string name="login_title">24*7 HEALTHCARE</string>
+    <string name="login_sub">Login</string>
+    <string name="register_title">24*7 HEALTHCARE</string>
+    <string name="register_sub">Register</string>
+    <string name="home_title">24*7 HEALTHCARE</string>
+    <string name="find_doctor_title">TOP DOCTORS</string>
+    <string name="lab_test_title">LAB TEST PACKAGES</string>
+    <string name="buy_medicine_title">BUY MEDICINES</string>
+    <string name="health_articles_title">HEALTH ARTICLES</string>
+    <string name="order_details_title">ORDER DETAILS</string>
+</resources>

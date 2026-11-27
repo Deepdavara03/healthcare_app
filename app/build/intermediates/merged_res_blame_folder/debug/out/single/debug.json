@@ -1,0 +1,202 @@
+[
+    {
+        "merged": "com.example.healthcare.app-merged_res-31:/layout_multi_lines.xml.flat",
+        "source": "com.example.healthcare.app-main-33:/layout/multi_lines.xml"
+    },
+    {
+        "merged": "com.example.healthcare.app-merged_res-31:/drawable_ic_delete.xml.flat",
+        "source": "com.example.healthcare.app-main-33:/drawable/ic_delete.xml"
+    },
+    {
+        "merged": "com.example.healthcare.app-merged_res-31:/drawable_ic_health4.xml.flat",
+        "source": "com.example.healthcare.app-main-33:/drawable/ic_health4.xml"
+    },
+    {
+        "merged": "com.example.healthcare.app-merged_res-31:/drawable_btn_bg_red.xml.flat",
+        "source": "com.example.healthcare.app-main-33:/drawable/btn_bg_red.xml"
+    },
+    {
+        "merged": "com.example.healthcare.app-merged_res-31:/layout_activity_home.xml.flat",
+        "source": "com.example.healthcare.app-main-33:/layout/activity_home.xml"
+    },
+    {
+        "merged": "com.example.healthcare.app-merged_res-31:/drawable_ic_health3.xml.flat",
+        "source": "com.example.healthcare.app-main-33:/drawable/ic_health3.xml"
+    },
+    {
+        "merged": "com.example.healthcare.app-merged_res-31:/layout_activity_admin.xml.flat",
+        "source": "com.example.healthcare.app-main-33:/layout/activity_admin.xml"
+    },
+    {
+        "merged": "com.example.healthcare.app-merged_res-31:/layout_activity_doctor_details.xml.flat",
+        "source": "com.example.healthcare.app-main-33:/layout/activity_doctor_details.xml"
+    },
+    {
+        "merged": "com.example.healthcare.app-merged_res-31:/drawable_bg_badge_cancelled.xml.flat",
+        "source": "com.example.healthcare.app-main-33:/drawable/bg_badge_cancelled.xml"
+    },
+    {
+        "merged": "com.example.healthcare.app-merged_res-31:/drawable_edittext_bg.xml.flat",
+        "source": "com.example.healthcare.app-main-33:/drawable/edittext_bg.xml"
+    },
+    {
+        "merged": "com.example.healthcare.app-merged_res-31:/drawable_ic_doctor.xml.flat",
+        "source": "com.example.healthcare.app-main-33:/drawable/ic_doctor.xml"
+    },
+    {
+        "merged": "com.example.healthcare.app-merged_res-31:/drawable_btn_bg.xml.flat",
+        "source": "com.example.healthcare.app-main-33:/drawable/btn_bg.xml"
+    },
+    {
+        "merged": "com.example.healthcare.app-merged_res-31:/layout_activity_login.xml.flat",
+        "source": "com.example.healthcare.app-main-33:/layout/activity_login.xml"
+    },
+    {
+        "merged": "com.example.healthcare.app-merged_res-31:/drawable_ic_medicine.xml.flat",
+        "source": "com.example.healthcare.app-main-33:/drawable/ic_medicine.xml"
+    },
+    {
+        "merged": "com.example.healthcare.app-merged_res-31:/layout_item_order.xml.flat",
+        "source": "com.example.healthcare.app-main-33:/layout/item_order.xml"
+    },
+    {
+        "merged": "com.example.healthcare.app-merged_res-31:/drawable_ic_lab_test.xml.flat",
+        "source": "com.example.healthcare.app-main-33:/drawable/ic_lab_test.xml"
+    },
+    {
+        "merged": "com.example.healthcare.app-merged_res-31:/layout_item_cart.xml.flat",
+        "source": "com.example.healthcare.app-main-33:/layout/item_cart.xml"
+    },
+    {
+        "merged": "com.example.healthcare.app-merged_res-31:/layout_activity_buy_medicine_book.xml.flat",
+        "source": "com.example.healthcare.app-main-33:/layout/activity_buy_medicine_book.xml"
+    },
+    {
+        "merged": "com.example.healthcare.app-merged_res-31:/drawable_ic_health5.xml.flat",
+        "source": "com.example.healthcare.app-main-33:/drawable/ic_health5.xml"
+    },
+    {
+        "merged": "com.example.healthcare.app-merged_res-31:/layout_activity_find_doctor.xml.flat",
+        "source": "com.example.healthcare.app-main-33:/layout/activity_find_doctor.xml"
+    },
+    {
+        "merged": "com.example.healthcare.app-merged_res-31:/layout_activity_cart_buy_medicine.xml.flat",
+        "source": "com.example.healthcare.app-main-33:/layout/activity_cart_buy_medicine.xml"
+    },
+    {
+        "merged": "com.example.healthcare.app-merged_res-31:/drawable_ic_health2.xml.flat",
+        "source": "com.example.healthcare.app-main-33:/drawable/ic_health2.xml"
+    },
+    {
+        "merged": "com.example.healthcare.app-merged_res-31:/layout_activity_lab_test_book.xml.flat",
+        "source": "com.example.healthcare.app-main-33:/layout/activity_lab_test_book.xml"
+    },
+    {
+        "merged": "com.example.healthcare.app-merged_res-31:/drawable_ic_remove.xml.flat",
+        "source": "com.example.healthcare.app-main-33:/drawable/ic_remove.xml"
+    },
+    {
+        "merged": "com.example.healthcare.app-merged_res-31:/layout_activity_lab_test.xml.flat",
+        "source": "com.example.healthcare.app-main-33:/layout/activity_lab_test.xml"
+    },
+    {
+        "merged": "com.example.healthcare.app-merged_res-31:/drawable_ic_article.xml.flat",
+        "source": "com.example.healthcare.app-main-33:/drawable/ic_article.xml"
+    },
+    {
+        "merged": "com.example.healthcare.app-merged_res-31:/drawable_bg_qty_button.xml.flat",
+        "source": "com.example.healthcare.app-main-33:/drawable/bg_qty_button.xml"
+    },
+    {
+        "merged": "com.example.healthcare.app-merged_res-31:/drawable_ic_health_logo.xml.flat",
+        "source": "com.example.healthcare.app-main-33:/drawable/ic_health_logo.xml"
+    },
+    {
+        "merged": "com.example.healthcare.app-merged_res-31:/drawable_ic_add.xml.flat",
+        "source": "com.example.healthcare.app-main-33:/drawable/ic_add.xml"
+    },
+    {
+        "merged": "com.example.healthcare.app-merged_res-31:/drawable_ic_search.xml.flat",
+        "source": "com.example.healthcare.app-main-33:/drawable/ic_search.xml"
+    },
+    {
+        "merged": "com.example.healthcare.app-merged_res-31:/layout_item_doctor.xml.flat",
+        "source": "com.example.healthcare.app-main-33:/layout/item_doctor.xml"
+    },
+    {
+        "merged": "com.example.healthcare.app-merged_res-31:/layout_item_medicine.xml.flat",
+        "source": "com.example.healthcare.app-main-33:/layout/item_medicine.xml"
+    },
+    {
+        "merged": "com.example.healthcare.app-merged_res-31:/layout_activity_book_appointment.xml.flat",
+        "source": "com.example.healthcare.app-main-33:/layout/activity_book_appointment.xml"
+    },
+    {
+        "merged": "com.example.healthcare.app-merged_res-31:/layout_activity_register.xml.flat",
+        "source": "com.example.healthcare.app-main-33:/layout/activity_register.xml"
+    },
+    {
+        "merged": "com.example.healthcare.app-merged_res-31:/drawable_ic_logout.xml.flat",
+        "source": "com.example.healthcare.app-main-33:/drawable/ic_logout.xml"
+    },
+    {
+        "merged": "com.example.healthcare.app-merged_res-31:/drawable_ic_health1.xml.flat",
+        "source": "com.example.healthcare.app-main-33:/drawable/ic_health1.xml"
+    },
+    {
+        "merged": "com.example.healthcare.app-merged_res-31:/drawable_ic_order.xml.flat",
+        "source": "com.example.healthcare.app-main-33:/drawable/ic_order.xml"
+    },
+    {
+        "merged": "com.example.healthcare.app-merged_res-31:/layout_activity_order_details.xml.flat",
+        "source": "com.example.healthcare.app-main-33:/layout/activity_order_details.xml"
+    },
+    {
+        "merged": "com.example.healthcare.app-merged_res-31:/layout_activity_cart_lab.xml.flat",
+        "source": "com.example.healthcare.app-main-33:/layout/activity_cart_lab.xml"
+    },
+    {
+        "merged": "com.example.healthcare.app-merged_res-31:/layout_item_article.xml.flat",
+        "source": "com.example.healthcare.app-main-33:/layout/item_article.xml"
+    },
+    {
+        "merged": "com.example.healthcare.app-merged_res-31:/layout_activity_buy_medicine_details.xml.flat",
+        "source": "com.example.healthcare.app-main-33:/layout/activity_buy_medicine_details.xml"
+    },
+    {
+        "merged": "com.example.healthcare.app-merged_res-31:/drawable_header_bg.xml.flat",
+        "source": "com.example.healthcare.app-main-33:/drawable/header_bg.xml"
+    },
+    {
+        "merged": "com.example.healthcare.app-merged_res-31:/layout_activity_lab_test_details.xml.flat",
+        "source": "com.example.healthcare.app-main-33:/layout/activity_lab_test_details.xml"
+    },
+    {
+        "merged": "com.example.healthcare.app-merged_res-31:/layout_activity_health_articles.xml.flat",
+        "source": "com.example.healthcare.app-main-33:/layout/activity_health_articles.xml"
+    },
+    {
+        "merged": "com.example.healthcare.app-merged_res-31:/drawable_ic_admin.xml.flat",
+        "source": "com.example.healthcare.app-main-33:/drawable/ic_admin.xml"
+    },
+    {
+        "merged": "com.example.healthcare.app-merged_res-31:/layout_activity_buy_medicine.xml.flat",
+        "source": "com.example.healthcare.app-main-33:/layout/activity_buy_medicine.xml"
+    },
+    {
+        "merged": "com.example.healthcare.app-merged_res-31:/layout_item_lab_test.xml.flat",
+        "source": "com.example.healthcare.app-main-33:/layout/item_lab_test.xml"
+    },
+    {
+        "merged": "com.example.healthcare.app-merged_res-31:/drawable_bg_badge_confirmed.xml.flat",
+        "source": "com.example.healthcare.app-main-33:/drawable/bg_badge_confirmed.xml"
+    },
+    {
+        "merged": "com.example.healthcare.app-merged_res-31:/drawable_card_bg.xml.flat",
+        "source": "com.example.healthcare.app-main-33:/drawable/card_bg.xml"
+    },
+    {
+        "merged": "com.example.healthcare.app-merged_res-31:/layout_activity_health_articles_details.xml.flat",
+        "source": "com.example.healthcare.app-main-33:/layout/activity_health_articles_details.xml"
+    }
+]
